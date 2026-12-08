@@ -1,4 +1,4 @@
-# Wren's Goodbye — [CTF name], December 2026
+# Wren's Goodbye — Trace Labs "Invisible" challenge, December 2026
 
 **Category:** OSINT · Steganography / Classical sources
 **Flags solved:** 1 of 1

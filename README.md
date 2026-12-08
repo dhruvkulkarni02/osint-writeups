@@ -4,8 +4,8 @@ Write-ups of open-source intelligence (OSINT) challenges and CTFs I've taken par
 
 | Challenge | Event | Date | Skills | Result |
 |---|---|---|---|---|
-| [Ghost Ship](2026-ghost-ship/) | [CTF name] | Dec 2026 | Image geolocation, maritime records, corporate registry research, encrypted archives, signal decoding, web archives | 3 of 3 flags |
-| [Wren's Goodbye](2026-wren-goodbye/) | [CTF name] | Dec 2026 | Zero-width text steganography, ruling out image steganography, classical-source research | 1 of 1 flags |
+| [Ghost Ship](2026-ghost-ship/) | Trace Labs: Adrift (Easy, Medium, Hard) | Dec 2026 | Image geolocation, maritime records, corporate registry research, encrypted archives, signal decoding, web archives | 3 of 3 flags |
+| [Wren's Goodbye](2026-wren-goodbye/) | Trace Labs: Invisible | Dec 2026 | Zero-width text steganography, ruling out image steganography, classical-source research | 1 of 1 flags |
 
 ## Ground rules
 

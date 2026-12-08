@@ -1,4 +1,4 @@
-# Ghost Ship — [CTF name], December 2026
+# Ghost Ship — Trace Labs "Adrift" challenges, December 2026
 
 **Category:** OSINT · Image geolocation / Maritime / Corporate records
 **Flags solved:** 3 of 3
@@ -22,7 +22,7 @@ What I noticed first:
 - An oil company's storage tank on the hill behind the harbor
 - Steep streets, row houses, and a working harbor right at the bottom of the street
 
-## Flag 1: Vessel name and city of seizure
+## Flag 1 (Adrift Easy): Vessel name and city of seizure
 
 1. **Observation:** The hull reads "CRUISE NORTH", an Arctic expedition cruise company.
 2. **Pivot:** I listed the ships Cruise North chartered and looked for the one known for vanishing. One of them broke her tow line in 2013 and drifted across the North Atlantic as a "ghost ship", which matches the prompt.
@@ -33,7 +33,7 @@ What I noticed first:
 
 **Flag:** withheld.
 
-## Flag 2: IMO number, owning corporation, and NEQ
+## Flag 2 (Adrift Medium): IMO number, owning corporation, and NEQ
 
 > "Find the IMO number of the vessel. Which corporation owned the cruise company that chartered her? What is the NEQ number of the corporation that owned the cruise company? Use the corporation's name as it appeared at that time."
 
@@ -75,7 +75,7 @@ The corporation's full legal name, with "Corporation" on the end, was rejected. 
 
 **Flag:** withheld.
 
-## Flag 3: Tracking the ghost ship
+## Flag 3 (Adrift Hard): Tracking the ghost ship
 
 > "We found this research folder on a radio enthusiast's blog... Find out what is hidden in the folder and answer the questions. Write the coordinates exactly as the source shows them and the date and time in UTC. The first sighting goes first."
 
